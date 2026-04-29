@@ -1,0 +1,52 @@
+:root {
+  /* 背景 */
+  --bg: #F0F7FF;
+  --bg2: #FFFFFF;
+  --bg3: #F5F8FC;
+  --bg4: #EDF2FA;
+  --bg-gradient: linear-gradient(180deg, #E2EFFF 0%, #E0F4FF 24%, #F0F7FF 100%);
+
+  /* 边框 */
+  --border: #E9E9E9;
+  --border2: #D3E4FF;
+
+  /* 文字 */
+  --text: #1A2238;
+  --text2: #6B7B9A;
+  --text3: #3B4A68;
+
+  /* 品牌色 */
+  --primary: #2C6CFF;
+  --primary-light: rgba(44, 108, 255, 0.08);
+  --primary-border: rgba(44, 108, 255, 0.15);
+  --primary-hover: #1A5AE6;
+
+  /* 功能色 */
+  --red: #F84721;
+  --red-light: rgba(248, 71, 33, 0.04);
+  --red-border: rgba(248, 71, 33, 0.15);
+  --green: #00B96B;
+  --green-light: #E8FFF3;
+  --gold: #FAAD14;
+  --gold-light: rgba(250, 173, 20, 0.06);
+  --gold-border: rgba(212, 136, 6, 0.2);
+
+  /* 阴影 */
+  --shadow-sm: 0px 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0px 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0px 8px 40px rgba(10, 17, 32, 0.18);
+  --shadow-blue: 0px 8px 32px rgba(44, 108, 255, 0.2);
+
+  /* 圆角 */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* 兼容 */
+  --gold2: #D48806;
+  --blue: #2C6CFF;
+  --orange: #FA8C16;
+  --purple: #722ED1;
+  --cyan: #13C2C2;
+}
